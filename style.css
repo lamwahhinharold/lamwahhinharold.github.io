@@ -1,0 +1,147 @@
+/**************************************************/
+/*               Body and Global                  */
+/**************************************************/
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-y: scroll;
+}
+
+body {
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  font:
+    normal 10pt/1.6 Verdana,
+    Arial,
+    sans-serif;
+  color: #000;
+}
+
+a:link,
+a:visited {
+  color: #0b6000;
+  text-decoration: none;
+}
+
+a:hover,
+a:active {
+  text-decoration: underline;
+}
+
+h2,
+h3 {
+  color: #000;
+  margin-bottom: 0.5em;
+}
+
+/**************************************************/
+/*            Layout Wrapper (.site-container)    */
+/**************************************************/
+.site-container {
+  margin: 0 auto;
+  max-width: 800px;
+  width: 90%;
+  padding: 0;
+  text-align: left;
+  padding-top: 30px;
+}
+
+/**************************************************/
+/*       Header / Profile (.profile-card)         */
+/**************************************************/
+.profile-card {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+/**************************************************/
+/*           Navigation (.nav)                    */
+/**************************************************/
+.nav {
+  width: 100%;
+}
+
+.nav ul {
+  padding: 0;
+  margin: 0;
+  background-color: #0b6000;
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+}
+
+.nav ul li {
+  display: block;
+}
+
+.nav ul li a {
+  display: block;
+  padding: 0.2em 1em;
+  background-color: #0b6000;
+  color: White !important; /* Overrides the default green link color */
+  text-decoration: none;
+  border-right: 1px solid #fff;
+}
+
+.nav ul li a:hover,
+.nav ul li a.active {
+  background-color: #118c00;
+  color: #fff !important;
+  text-decoration: none;
+}
+
+/**************************************************/
+/*         Content Area (.content)                */
+/**************************************************/
+.content {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+/**************************************************/
+/*            Footer (.footer)                    */
+/**************************************************/
+.footer {
+  width: 100%;
+  margin-top: 40px;
+  padding-bottom: 40px;
+  border-top: 1px solid #ccc;
+  padding-top: 15px;
+}
+
+.footer h3 {
+  color: #0b6000;
+  font-weight: bold;
+}
+
+/**************************************************/
+/*            Mobile Responsiveness               */
+/**************************************************/
+@media screen and (max-width: 480px) {
+  .site-container {
+    width: 80%;
+  }
+
+  /* Stack the navigation vertically */
+  .nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav ul li a {
+    border-right: none;
+    border-bottom: 1px solid #fff;
+    padding: 0.6em 1em; /* Slightly larger tap targets for mobile */
+  }
+
+  /* Remove bottom border from the last item */
+  .nav ul li:last-child a {
+    border-bottom: none;
+  }
+}
